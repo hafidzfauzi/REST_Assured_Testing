@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Testing Suite" verbose="1">
+
+    <!-- User API Tests using JSONPlaceholder -->
+    <test name="User API Tests - JSONPlaceholder">
+        <classes>
+            <class name="com.praktikum.api.tests.UserAPITests" />
+        </classes>
+    </test>
+
+    <!-- Authentication Tests using ReqRes -->
+    <test name="Authentication Tests - ReqRes">
+        <classes>
+            <class name="com.praktikum.api.tests.AuthenticationTests" />
+        </classes>
+    </test>
+
+    <!-- Advanced Scenarios -->
+    <test name="Advanced API Tests">
+        <classes>
+            <class name="com.praktikum.api.tests.AdvancedAPITests" />
+        </classes>
+    </test>
+
+    <!-- Faker-Based Data Tests -->
+    <test name="Faker Data Tests">
+        <classes>
+            <class name="com.praktikum.api.tests.FakerDataTests" />
+        </classes>
+    </test>
+
+</suite>

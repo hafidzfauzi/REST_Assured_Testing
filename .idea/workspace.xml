@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5da9defc-fc91-4eae-bf26-4f55338786d4" name="Changes" comment="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="module" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="MIXED" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;rifkyverisetiawan&quot;
+  }
+}</component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="72ffccd4-6ed2-4997-a311-4b14ee7e025d" />
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/rifkyverisetiawan/REST_Assured_Testing.git&quot;,
+    &quot;accountId&quot;: &quot;72ffccd4-6ed2-4997-a311-4b14ee7e025d&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3646tNFrYdooFaDhAdYyrwcYJ8f" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "HOTFIX_customHotfixCommitMessage_text": "Tagging hotfix %name%",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RELEASE_customTagCommitMessage_text": "Tagging version %name%",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "TestNG.AdvencedAPITests.executor": "Coverage",
+    "TestNG.D:/Project/REST Assured Testing/testng.xml.executor": "Run",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/Project/REST Assured Testing",
+    "onboarding.tips.debug.path": "D:/Project/REST Assured Testing/src/main/java/com/praktikum/rest/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="TestNG.D:/Project/REST Assured Testing/testng.xml">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="REST Assured Testing" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <module name="REST Assured Testing" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="AdvencedAPITests" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="api-testing-rest-assured" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.praktikum.api.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.praktikum.api.tests" />
+      <option name="MAIN_CLASS_NAME" value="com.praktikum.api.tests.AdvencedAPITests" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="D:/Project/REST Assured Testing/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="api-testing-rest-assured" />
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.D:/Project/REST Assured Testing/testng.xml" />
+        <item itemvalue="TestNG.AdvencedAPITests" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5da9defc-fc91-4eae-bf26-4f55338786d4" name="Changes" comment="" />
+      <created>1764253715515</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764253715515</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B">
+      <option name="closed" value="true" />
+      <created>1766062073092</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1766062073092</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B">
+      <option name="closed" value="true" />
+      <created>1766062539867</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1766062539867</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B">
+      <option name="closed" value="true" />
+      <created>1766062579166</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1766062579166</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B">
+      <option name="closed" value="true" />
+      <created>1766062637246</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1766062637246</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B">
+      <option name="closed" value="true" />
+      <created>1766064839345</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1766064839345</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B">
+      <option name="closed" value="true" />
+      <created>1766064945553</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1766064945553</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Merge remote-tracking branch 'origin/main'" />
+    <MESSAGE value="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B" />
+    <option name="LAST_COMMIT_MESSAGE" value="Nama : Hafidz Fauzi NPM : 230209045 Kelas : RKS 3B" />
+  </component>
+</project>
